@@ -1,6 +1,6 @@
 // Guarda o programa no aparelho para abrir sem internet.
 // Com internet, busca sempre a versão mais nova do index.html.
-const CACHE = 'mastertec-rcb-v1';
+const CACHE = 'mastertec-rcb-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'inter.woff2', 'jetbrains-mono.woff2',
   'icone-180.png', 'icone-192.png', 'icone-512.png'];
 
